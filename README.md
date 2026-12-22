@@ -6,6 +6,7 @@ Windows users can also download the .exe file in Releases.
 
 The game does not have much functionality yet but more will be added later.
 
+NO AI was used.
 
 ## Features
 - Player can be moved around
